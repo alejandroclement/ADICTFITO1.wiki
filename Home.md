@@ -1,2 +1,2 @@
 Welcome to the ADICTFITO wiki!     
-The wiki of the digital fitoplancton program of Plancton Andino (www.plancton.cl)
+This is the wiki of the digital phytoplankton program of Plancton Andino (www.plancton.cl)
