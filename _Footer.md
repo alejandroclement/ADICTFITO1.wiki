@@ -1,0 +1,1 @@
+![Skeletonema](https://github.com/alejandroclement/ADICTFITO/blob/main/AP05119-1m-20x-1.jpg?raw=true)
